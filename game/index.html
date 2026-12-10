@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: #0b0e13; color: #d7dce2;
+    font-family: "DejaVu Sans Mono", "JetBrains Mono", Menlo, Consolas, monospace;
+  }
+  #app { width: 1240px; margin: 0 auto; padding: 10px 14px 6px; }
+  .head { display: flex; align-items: baseline; gap: 14px; padding: 2px 0 8px;
+    border-bottom: 2px solid #2a313c; }
+  .title { font-size: 20px; font-weight: bold; letter-spacing: 2px; color: #ffe14a; }
+  .subtitle { font-size: 12px; color: #8a94a3; }
+  .main { display: flex; gap: 14px; margin-top: 10px; }
+  .mapwrap { flex: 0 0 auto; }
+  .map {
+    margin: 0; font-size: 14px; line-height: 16px; letter-spacing: 1px;
+    background: #10141b; border: 1px solid #2a313c; padding: 5px 7px;
+  }
+  .mapfoot { font-size: 12px; color: #e8c15a; padding: 5px 2px 0; }
+  .side { flex: 1 1 auto; min-width: 0; }
+  .panel { border: 1px solid #2a313c; background: #10141b; margin-bottom: 6px; }
+  .pt { background: #1a212c; color: #9fd8ef; font-size: 12px; font-weight: bold;
+    letter-spacing: 1px; padding: 3px 8px; border-bottom: 1px solid #2a313c; }
+  .pl { font-size: 12px; line-height: 1.45; padding: 2px 8px; color: #c9d1da; }
+  .bottom { margin-top: 4px; }
+  .help { font-size: 12px; color: #8a94a3; border: 1px solid #2a313c;
+    background: #10141b; padding: 6px 10px; line-height: 1.4; }
+  .encounter { border: 2px solid #ff6a5a; background: #1c1214; padding: 6px 12px; }
+  .enc-title { font-size: 14px; font-weight: bold; color: #ff8a7a; letter-spacing: 1px; }
+  .enc-intro { font-size: 12.5px; color: #e8d5d0; margin: 4px 0 6px; }
+  .choices { display: grid; grid-template-columns: 1fr 1fr; gap: 5px 14px; }
+  .choice { font-size: 12.5px; border: 1px solid #3a2a28; background: #241a18; padding: 5px 8px; }
+  .choice b { color: #ffe14a; }
+  .choice.blocked { opacity: 0.45; }
+  .choice .hint { color: #b9a89f; font-size: 12px; }
+  .enc-foot { font-size: 12px; color: #c9a227; margin-top: 6px; }
+  .outcome { border: 2px solid #7ad9a0; background: #101a14; padding: 8px 14px; }
+  .outcome.lost { border-color: #ff6a5a; background: #1c1214; }
+  .out-title { font-size: 18px; font-weight: bold; letter-spacing: 1px; color: #7ad9a0; }
+  .outcome.lost .out-title { color: #ff8a7a; }
+  .out-cause { font-size: 14px; margin: 6px 0; }
+  .out-line { font-size: 13px; color: #c9d1da; line-height: 1.5; }
+  .out-foot { font-size: 12px; color: #c9a227; margin-top: 8px; }
+  .credits { font-size: 11px; color: #5a6270; padding: 8px 2px 0; }
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
